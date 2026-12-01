@@ -30,5 +30,11 @@
 {"op": "add", "path": "/defaultBlueprints/tier1/-", "value": { "item": "golddrill" }},
 {"op": "add", "path": "/defaultBlueprints/tier1/-", "value": { "item": "platinumdrill" }},
 {"op": "add", "path": "/defaultBlueprints/tier1/-", "value": { "item": "diamonddrill" }},
-{"op": "add", "path": "/defaultBlueprints/tier1/-", "value": { "item": "r-platingcrucible" }}
+{"op": "add", "path": "/defaultBlueprints/tier1/-", "value": { "item": "r-platingcrucible" }},
+  {
+    "op": "add",
+    "path": "/genericScriptContexts/shipstatupgrades",
+    "value": "/scripts/ship_stat_upgrades.lua"
+  }
+
 ]
