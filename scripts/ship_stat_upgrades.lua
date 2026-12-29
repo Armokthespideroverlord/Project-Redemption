@@ -2,13 +2,13 @@ local TIER_BONUSES = {
   [1]  = { shipSpeed = 0.0,   fuelEfficiency = 0.000, maxFuel = 0 },
   [2]  = { shipSpeed = 0.0,   fuelEfficiency = 0.000, maxFuel = 0 },
   [3]  = { shipSpeed = 0.0,   fuelEfficiency = 0.000, maxFuel = 0 },
-  [4]  = { shipSpeed = 2.25,  fuelEfficiency = 0.150, maxFuel = 250 },
-  [5]  = { shipSpeed = 2.625, fuelEfficiency = 0.175, maxFuel = 500 },
-  [6]  = { shipSpeed = 3.00,  fuelEfficiency = 0.200, maxFuel = 800 },
-  [7]  = { shipSpeed = 3.375, fuelEfficiency = 0.225, maxFuel = 1100 },
-  [8]  = { shipSpeed = 3.75,  fuelEfficiency = 0.250, maxFuel = 1500 },
-  [9]  = { shipSpeed = 4.125, fuelEfficiency = 0.275, maxFuel = 2000 },
-  [10] = { shipSpeed = 4.50,  fuelEfficiency = 0.300, maxFuel = 2500 }
+  [4]  = { shipSpeed = 2.25,  fuelEfficiency = 0.150, maxFuel = 100 },
+  [5]  = { shipSpeed = 2.625, fuelEfficiency = 0.175, maxFuel = 200 },
+  [6]  = { shipSpeed = 3.00,  fuelEfficiency = 0.200, maxFuel = 300 },
+  [7]  = { shipSpeed = 3.375, fuelEfficiency = 0.225, maxFuel = 400 },
+  [8]  = { shipSpeed = 3.75,  fuelEfficiency = 0.250, maxFuel = 500},
+  [9]  = { shipSpeed = 4.125, fuelEfficiency = 0.275, maxFuel = 600},
+  [10] = { shipSpeed = 4.50,  fuelEfficiency = 0.300, maxFuel = 700 }
 }
 
 local MAX_EFFICIENCY_CAP = 0.90
